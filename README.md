@@ -1,5 +1,5 @@
 # Maddlite
-**Logiciel d'analyse de données téléphoniques dédié à l enquête judiciaire**
+**Logiciel d'analyse de données téléphoniques dédié à l'enquête judiciaire**
 
 Maddlite est une application de bureau développée en Python, destinée à Ubuntu et Windows, aussi exécutable depuis une clé USB.
 
