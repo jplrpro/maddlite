@@ -29,9 +29,9 @@ C'est terminé Maddlite est accessible depuis votre lanceur d'applications!
 
 Un fichier `.desktop` est fourni pour lancer Maddlite depuis le menu d'Ubuntu.
 
-## Soutenir le projet
+## Soutenir le projet par un don
 
-Mindscape est développé sur mon temps personnel. Il génère des frais de développement/hébergement.
+Maddlite est développé sur mon temps personnel. Il génère des frais de développement/hébergement.
 Si l'outil vous est utile, vous pouvez le soutenir en faisant un don pour permettre sa maintenance et son évolution : *https://donate.stripe.com/eVq8wP8LR7SgfprdOo2sM03*.
 
 ## Licence
