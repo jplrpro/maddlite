@@ -44,5 +44,6 @@ Maddlite est **gratuit pour un usage personnel et non commercial**, conformémen
 
 ## Contact
 
-*https://www.facebook.com/share/1A3CNnRYgb/?mibextid=wwXIfr*
+*https://www.facebook.com/share/1A3CNnRYgb/?mibextid=wwXIfr* 
+ou 
 *jplrpro@gmail.com*
