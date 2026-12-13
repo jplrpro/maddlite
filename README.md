@@ -32,7 +32,7 @@ Un fichier `.desktop` est fourni pour lancer Maddlite depuis le menu d'Ubuntu.
 ## Soutenir le projet par un don
 
 Maddlite est développé sur mon temps personnel. Il génère des frais de développement/hébergement.
-Si l'outil vous est utile, vous pouvez le soutenir en faisant un don pour permettre sa maintenance et son évolution : *https://donate.stripe.com/eVq8wP8LR7SgfprdOo2sM03*.
+Si l'outil vous est utile, vous pouvez le soutenir en faisant un don pour permettre sa maintenance et son évolution : *https://buy.stripe.com/fZu9ATfafdcA6SV8u42sM04*.
 
 ## Licence
 
